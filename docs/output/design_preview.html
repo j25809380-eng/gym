@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>体育场馆预约 — 年轻化运动预约平台</title>
+<style>
+/* ══════════════════════════ CSS Variables ══════════════════════════ */
+:root {
+  --p-blue-start: #6C63FF;
+  --p-blue-end: #3F3D9E;
+  --p-accent: #FF6B6B;
+  --p-cyan: #00D2FF;
+  --p-green: #00D68F;
+  --bg-dark: #0D0D1A;
+  --bg-card: #1A1A2E;
+  --bg-card2: #16213E;
+  --text-primary: #EAEAF0;
+  --text-secondary: #9090A8;
+  --radius: 20px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ══════════════════════════ Reset & Base ══════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { color: var(--p-cyan); text-decoration: none; }
+
+/* ══════════════════════════ Hero Section ══════════════════════════ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--p-blue-start) 0%, var(--p-blue-end) 50%, #1a1a4e 100%);
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 10a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 32a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM10 30a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm40 0a4 4 0 1 1 0 8 4 4 0 0 1 0-8z' fill='rgba(255,255,255,0.06)'/%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+.hero-content { position: relative; z-index: 1; max-width: 800px; }
+.hero-badge {
+  display: inline-block; padding: 6px 20px; border-radius: 30px;
+  background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+  color: #fff; font-size: 0.9rem; margin-bottom: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800;
+  background: linear-gradient(to right, #fff, #B3AAFF);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; margin-bottom: 1rem;
+}
+.hero .tagline { font-size: 1.25rem; color: rgba(255,255,255,0.75); margin-bottom: 2.5rem; }
+.hero .mockup-phone {
+  width: 280px; height: 500px; background: rgba(255,255,255,0.08);
+  border-radius: 40px; border: 3px solid rgba(255,255,255,0.25);
+  margin: 2rem auto 0; position: relative;
+  backdrop-filter: blur(10px);
+}
+.mockup-notch {
+  position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
+  width: 120px; height: 28px; background: rgba(0,0,0,0.4); border-radius: 20px;
+}
+.mockup-screen {
+  position: absolute; top: 56px; left: 12px; right: 12px; bottom: 12px;
+  background: linear-gradient(180deg, #1a1a4e 0%, #0D0D1A 100%); border-radius: 28px;
+  display: flex; align-items: center; justify-content: center;
+}
+.mockup-screen span { color: rgba(255,255,255,0.4); font-size: 0.85rem; }
+.scroll-hint { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); animation: bounce 2s infinite; }
+.scroll-hint span { font-size: 2rem; color: rgba(255,255,255,0.5); }
+@keyframes bounce { 0%,100% { translate: 0 0 } 50% { translate: 0 10px } }
+
+/* ══════════════════════════ Navigation ══════════════════════════ */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(13,13,26,0.85); backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  padding: 0.75rem 2rem; display: flex; align-items: center; justify-content: center;
+  gap: 2rem; flex-wrap: wrap;
+}
+nav a { color: var(--text-secondary); font-size: 0.9rem; transition: var(--transition); }
+nav a:hover { color: var(--p-cyan); }
+
+/* ══════════════════════════ Sections ══════════════════════════ */
+.section { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem; }
+.section-title { font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem; text-align: center; }
+.section-sub { color: var(--text-secondary); text-align: center; margin-bottom: 3rem; font-size: 1.05rem; }
+
+/* ══════════════════════════ Feature Cards ══════════════════════════ */
+.features-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.feature-card {
+  background: var(--bg-card); border-radius: var(--radius); padding: 2rem;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: var(--transition); cursor: pointer;
+}
+.feature-card:hover { transform: translateY(-4px); border-color: var(--p-blue-start); box-shadow: 0 12px 40px rgba(108,99,255,0.15); }
+.feature-icon {
+  width: 52px; height: 52px; border-radius: 14px; display: flex;
+  align-items: center; justify-content: center; font-size: 1.5rem;
+  margin-bottom: 1rem; background: linear-gradient(135deg, var(--p-blue-start), var(--p-blue-end));
+}
+.feature-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.feature-card p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; }
+
+/* ══════════════════════════ Color Palette ══════════════════════════ */
+.color-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; }
+.color-swatch {
+  background: var(--bg-card); border-radius: var(--radius); overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.color-demo { height: 80px; }
+.color-info { padding: 0.75rem 1rem; }
+.color-info .name { font-size: 0.8rem; font-weight: 600; }
+.color-info .hex { font-size: 0.75rem; color: var(--text-secondary); font-family: monospace; }
+
+/* ══════════════════════════ Specs Grid ══════════════════════════ */
+.specs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.spec-card {
+  background: var(--bg-card); border-radius: var(--radius); padding: 1.5rem;
+  text-align: center; border: 1px solid rgba(255,255,255,0.06);
+}
+.spec-card .value { font-size: 2rem; font-weight: 800; background: linear-gradient(135deg, var(--p-blue-start), var(--p-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.spec-card .label { color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.3rem; }
+
+/* ══════════════════════════ Tech Stack Tags ══════════════════════════ */
+.tags { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
+.tag {
+  padding: 8px 18px; border-radius: 24px; font-size: 0.85rem;
+  background: rgba(108,99,255,0.12); color: var(--p-blue-start);
+  border: 1px solid rgba(108,99,255,0.2); transition: var(--transition);
+}
+.tag:hover { background: rgba(108,99,255,0.22); transform: scale(1.05); }
+
+/* ══════════════════════════ QR Code Area ══════════════════════════ */
+.qr-section {
+  background: linear-gradient(135deg, var(--bg-card), var(--bg-card2));
+  border-radius: var(--radius); padding: 3rem; text-align: center;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.qr-placeholder {
+  width: 160px; height: 160px; background: white; border-radius: 16px;
+  margin: 1.5rem auto; display: flex; align-items: center; justify-content: center;
+  color: #333; font-size: 0.8rem; font-weight: 600;
+}
+
+/* ══════════════════════════ Footer ══════════════════════════ */
+footer {
+  text-align: center; padding: 3rem 2rem; color: var(--text-secondary);
+  border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.85rem;
+}
+
+/* ══════════════════════════ Mobile App Screenshot Mockups ══════════════════════════ */
+.screenshots {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+.screen-mock {
+  background: var(--bg-card2); border-radius: 24px; overflow: hidden;
+  border: 2px solid rgba(255,255,255,0.06); transition: var(--transition);
+}
+.screen-mock:hover { transform: translateY(-6px); border-color: var(--p-blue-start); }
+.screen-header {
+  background: linear-gradient(135deg, var(--p-blue-start), var(--p-blue-end));
+  padding: 0.65rem 1rem; font-size: 0.75rem; font-weight: 600; text-align: center;
+}
+.screen-body {
+  padding: 1.5rem; text-align: center; min-height: 280px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.screen-body .page-icon { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.screen-body .page-name { font-weight: 700; margin-bottom: 0.4rem; }
+.screen-body .page-desc { color: var(--text-secondary); font-size: 0.8rem; line-height: 1.4; }
+
+/* ══════════════════════════ Responsive ══════════════════════════ */
+@media (max-width: 768px) {
+  .hero { min-height: 85vh; } .hero h1 { font-size: 2.2rem; }
+  .mockup-phone { width: 220px; height: 400px; }
+  nav { gap: 1rem; padding: 0.6rem 1rem; } nav a { font-size: 0.8rem; }
+  .section { padding: 3rem 1rem; }
+  .section-title { font-size: 1.6rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════════════ Hero ════════════════════ -->
+<section class="hero" id="top">
+  <div class="hero-content">
+    <div class="hero-badge">Sports Venue Booking · v1.0</div>
+    <h1>约场青春<br>即刻开打</h1>
+    <p class="tagline">年轻化体育场馆预约平台 — 找场馆、约场次、一起运动</p>
+  </div>
+  <div class="mockup-phone">
+    <div class="mockup-notch"></div>
+    <div class="mockup-screen"><span>App 预览</span></div>
+  </div>
+  <div class="scroll-hint"><span>↓</span></div>
+</section>
+
+<!-- ════════════════════ Nav ════════════════════ -->
+<nav>
+  <a href="#features">核心功能</a>
+  <a href="#screens">页面展示</a>
+  <a href="#design">设计规范</a>
+  <a href="#stack">技术栈</a>
+  <a href="#preview">扫码预览</a>
+</nav>
+
+<!-- ════════════════════ Core Features ════════════════════ -->
+<section class="section" id="features">
+  <h2 class="section-title">核心功能</h2>
+  <p class="section-sub">年轻化 · 轻质感 · 强社交感</p>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🏟️</div><h3>场馆探索</h3>
+      <p>双列瀑布流卡片，运动类型筛选，搜索直达。大图占比 + 渐变遮罩 + 价格浮层。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📅</div><h3>时段预约</h3>
+      <p>周视图日历 + 胶囊形时间格子。选中渐变反馈，满场灰色不可点，冲突智能检测。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💳</div><h3>模拟支付</h3>
+      <p>微信/支付宝二选一，支付成功弹窗动画。订单状态机驱动完整生命周期。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📋</div><h3>订单管理</h3>
+      <p>Tab 状态筛选 + 左滑取消 + 一键评价。状态标签色彩语义化，操作按钮按状态显示。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⭐</div><h3>评价系统</h3>
+      <p>已使用订单可评分评价。1-5 星 RatingBar + 文字评论，评价数据本地持久化。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">👤</div><h3>个人中心</h3>
+      <p>渐变弧形头部 + 彩虹边框头像 + 运动数据卡片。游戏化等级系统，截图分享友好。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ Screen Mockups ════════════════════ -->
+<section class="section" id="screens" style="background: rgba(255,255,255,0.01);">
+  <h2 class="section-title">页面展示</h2>
+  <p class="section-sub">覆盖用户端完整流程</p>
+  <div class="screenshots">
+    <div class="screen-mock">
+      <div class="screen-header">登录页</div>
+      <div class="screen-body">
+        <div class="page-icon">🔐</div>
+        <div class="page-name">全屏渐变 + 毛玻璃卡片</div>
+        <div class="page-desc">运动插画 + "找到你的运动搭子" Slogan</div>
+      </div>
+    </div>
+    <div class="screen-mock">
+      <div class="screen-header">场馆列表</div>
+      <div class="screen-body">
+        <div class="page-icon">🏟️</div>
+        <div class="page-name">双列瀑布流</div>
+        <div class="page-desc">搜索栏 30dp 圆角 + 分类 Chip + 卡片大图</div>
+      </div>
+    </div>
+    <div class="screen-mock">
+      <div class="screen-header">场馆详情</div>
+      <div class="screen-body">
+        <div class="page-icon">📸</div>
+        <div class="page-name">图片轮播 + 时间格子</div>
+        <div class="page-desc">ViewPager2 轮播 + 毛玻璃悬浮价格条 + 胶囊场次</div>
+      </div>
+    </div>
+    <div class="screen-mock">
+      <div class="screen-header">订单页</div>
+      <div class="screen-body">
+        <div class="page-icon">📋</div>
+        <div class="page-name">状态标签 + 左滑操作</div>
+        <div class="page-desc">缩略图卡 + 色彩标签 + 一键评价</div>
+      </div>
+    </div>
+    <div class="screen-mock">
+      <div class="screen-header">个人中心</div>
+      <div class="screen-body">
+        <div class="page-icon">👤</div>
+        <div class="page-name">渐变顶部 + 运动数据</div>
+        <div class="page-desc">彩虹头像边框 + 卡片菜单 + 等级系统</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ Design Specs ════════════════════ -->
+<section class="section" id="design">
+  <h2 class="section-title">设计规范</h2>
+  <p class="section-sub">基于 Design Token 三层架构</p>
+
+  <!-- Color Palette -->
+  <h3 style="margin-bottom:1rem;margin-top:2rem;">色彩系统</h3>
+  <div class="color-grid">
+    <div class="color-swatch"><div class="color-demo" style="background:linear-gradient(135deg,#6C63FF,#3F3D9E)"></div><div class="color-info"><div class="name">主色 Primary</div><div class="hex">#6C63FF → #3F3D9E</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:linear-gradient(135deg,#00D2FF,#3A7BD5)"></div><div class="color-info"><div class="name">辅色 Secondary</div><div class="hex">#00D2FF → #3A7BD5</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:#FF6B6B"></div><div class="color-info"><div class="name">强调 Accent</div><div class="hex">#FF6B6B</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:#00D68F"></div><div class="color-info"><div class="name">成功 Green</div><div class="hex">#00D68F</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:#F8F9FF"></div><div class="color-info"><div class="name">背景 Light</div><div class="hex">#F8F9FF</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:#1A1A2E"></div><div class="color-info"><div class="name">文字 Primary</div><div class="hex">#1A1A2E</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:#0D0D1A"></div><div class="color-info"><div class="name">暗色背景</div><div class="hex">#0D0D1A</div></div></div>
+    <div class="color-swatch"><div class="color-demo" style="background:#CCF8F9FF"></div><div class="color-info"><div class="name">毛玻璃 Glass</div><div class="hex">#CCF8F9FF</div></div></div>
+  </div>
+
+  <!-- Spec Cards -->
+  <h3 style="margin-bottom:1rem;margin-top:2.5rem;">尺寸 & 形状</h3>
+  <div class="specs-grid">
+    <div class="spec-card"><div class="value">28dp</div><div class="label">按钮圆角（胶囊形）</div></div>
+    <div class="spec-card"><div class="value">20dp</div><div class="label">卡片圆角</div></div>
+    <div class="spec-card"><div class="value">48dp</div><div class="label">主按钮高度</div></div>
+    <div class="spec-card"><div class="value">4dp</div><div class="label">间距基准</div></div>
+    <div class="spec-card"><div class="value">4dp</div><div class="label">卡片阴影 elevation</div></div>
+    <div class="spec-card"><div class="value">150ms</div><div class="label">按压动画时长</div></div>
+  </div>
+
+  <!-- Typography -->
+  <h3 style="margin-bottom:1rem;margin-top:2.5rem;">字体系统</h3>
+  <div class="specs-grid">
+    <div class="spec-card"><div class="value">Poppins</div><div class="label">标题 / 数字 / 英文</div></div>
+    <div class="spec-card"><div class="value">Noto Sans SC</div><div class="label">中文正文</div></div>
+    <div class="spec-card"><div class="value">28sp</div><div class="label">大标题</div></div>
+    <div class="spec-card"><div class="value">14sp</div><div class="label">正文</div></div>
+    <div class="spec-card"><div class="value">20sp</div><div class="label">价格数字</div></div>
+    <div class="spec-card"><div class="value">1.5x</div><div class="label">行高</div></div>
+  </div>
+</section>
+
+<!-- ════════════════════ Tech Stack ════════════════════ -->
+<section class="section" id="stack">
+  <h2 class="section-title">技术栈</h2>
+  <p class="section-sub">Android 原生 · 现代组件</p>
+  <div class="tags">
+    <span class="tag">Java 8+</span><span class="tag">XML Layouts</span>
+    <span class="tag">Material Design 3</span><span class="tag">MVP 架构</span>
+    <span class="tag">Retrofit 2.9</span><span class="tag">Gson</span>
+    <span class="tag">Glide 4.16</span><span class="tag">ViewPager2</span>
+    <span class="tag">RecyclerView</span><span class="tag">BottomNavigationView</span>
+    <span class="tag">CardView</span><span class="tag">FlexboxLayout</span>
+    <span class="tag">SwipeRefreshLayout</span><span class="tag">SharedPreferences</span>
+    <span class="tag">JUnit 4</span><span class="tag">Mockito</span>
+    <span class="tag">Android SDK 24-34</span><span class="tag">Gradle 8.2</span>
+  </div>
+</section>
+
+<!-- ════════════════════ QR Code ════════════════════ -->
+<section class="section" id="preview">
+  <div class="qr-section">
+    <h2 style="font-size:1.6rem;margin-bottom:0.5rem;">扫码体验</h2>
+    <p style="color:var(--text-secondary);">在 Android Studio 中打开项目，Build & Run 即可体验完整 App</p>
+    <div class="qr-placeholder">
+      <span>扫码预览<br>Run App</span>
+    </div>
+    <p style="color:var(--text-secondary);font-size:0.8rem;">
+      项目路径: C:/Users/25809/Desktop/体育场馆预约<br>
+      最低 API 24 · 目标 API 34 · Java + XML
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>体育场馆预约 App · Sports Venue Booking</p>
+  <p style="margin-top:0.3rem;">年轻化运动预约平台 — 约场青春，即刻开打</p>
+  <p style="margin-top:1rem;font-size:0.75rem;">&copy; 2026 · Built with Material Design 3</p>
+</footer>
+
+<script>
+// Smooth scroll for nav links
+document.querySelectorAll('nav a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) t.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// Scroll-triggered feature card animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.feature-card, .screen-mock, .spec-card, .color-swatch').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>

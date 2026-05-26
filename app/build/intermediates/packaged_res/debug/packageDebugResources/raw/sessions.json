@@ -1,0 +1,134 @@
+[
+  {
+    "id": "s001",
+    "venueId": "v001",
+    "date": "2026-05-23",
+    "startTime": "08:00",
+    "endTime": "09:30",
+    "price": 30,
+    "totalCount": 4,
+    "bookedCount": 2,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s002",
+    "venueId": "v001",
+    "date": "2026-05-23",
+    "startTime": "09:30",
+    "endTime": "11:00",
+    "price": 30,
+    "totalCount": 4,
+    "bookedCount": 0,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s003",
+    "venueId": "v001",
+    "date": "2026-05-23",
+    "startTime": "11:00",
+    "endTime": "12:30",
+    "price": 30,
+    "totalCount": 4,
+    "bookedCount": 4,
+    "status": "FULL"
+  },
+  {
+    "id": "s004",
+    "venueId": "v001",
+    "date": "2026-05-23",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "price": 40,
+    "totalCount": 4,
+    "bookedCount": 1,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s005",
+    "venueId": "v001",
+    "date": "2026-05-23",
+    "startTime": "15:30",
+    "endTime": "17:00",
+    "price": 40,
+    "totalCount": 4,
+    "bookedCount": 3,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s006",
+    "venueId": "v001",
+    "date": "2026-05-23",
+    "startTime": "18:00",
+    "endTime": "19:30",
+    "price": 50,
+    "totalCount": 4,
+    "bookedCount": 4,
+    "status": "FULL"
+  },
+  {
+    "id": "s007",
+    "venueId": "v001",
+    "date": "2026-05-24",
+    "startTime": "08:00",
+    "endTime": "09:30",
+    "price": 30,
+    "totalCount": 4,
+    "bookedCount": 0,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s008",
+    "venueId": "v001",
+    "date": "2026-05-24",
+    "startTime": "09:30",
+    "endTime": "11:00",
+    "price": 30,
+    "totalCount": 4,
+    "bookedCount": 2,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s009",
+    "venueId": "v001",
+    "date": "2026-05-24",
+    "startTime": "11:00",
+    "endTime": "12:30",
+    "price": 30,
+    "totalCount": 4,
+    "bookedCount": 0,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s010",
+    "venueId": "v001",
+    "date": "2026-05-24",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "price": 40,
+    "totalCount": 4,
+    "bookedCount": 4,
+    "status": "FULL"
+  },
+  {
+    "id": "s011",
+    "venueId": "v001",
+    "date": "2026-05-24",
+    "startTime": "15:30",
+    "endTime": "17:00",
+    "price": 40,
+    "totalCount": 4,
+    "bookedCount": 1,
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "s012",
+    "venueId": "v001",
+    "date": "2026-05-24",
+    "startTime": "18:00",
+    "endTime": "19:30",
+    "price": 50,
+    "totalCount": 4,
+    "bookedCount": 3,
+    "status": "AVAILABLE"
+  }
+]

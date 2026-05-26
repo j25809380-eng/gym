@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 彩虹边框头像背景 (SVG圆形渐变模拟) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/card_bg"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <stroke android:width="3dp" android:color="@color/gradient_vip_start"/>
+        </shape>
+    </item>
+</layer-list>

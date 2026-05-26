@@ -1,0 +1,614 @@
+[
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_coupon.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_coupon.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_list_icon_button.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_list_icon_button.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_squash.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_squash.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_basketball.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_basketball.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_profile_header.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_profile_header.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_tabletennis2.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_tabletennis2.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_boxing.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_boxing.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_app_logo.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_app_logo.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_lock.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_skeleton_shimmer.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_skeleton_shimmer.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_volleyball_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_volleyball_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_dot_indicator.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_dot_indicator.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/anim_item_fade_in_up.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/anim/item_fade_in_up.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_volleyball_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_volleyball_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_report.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_report.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_archery_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_archery_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_open_hours.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_open_hours.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_football.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_football.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_placeholder_venue.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/placeholder_venue.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_item_venue_card.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/item_venue_card.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_climbing.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_climbing.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_item_session.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/item_session.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_price_tag.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_price_tag.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/raw_orders.json.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/raw/orders.json"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_tennis.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_tennis.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_gym_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_gym_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_football_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_football_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_table_tennis_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_table_tennis_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_profile.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_item_date.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/item_date.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_badminton2.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_badminton2.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_search_bar.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_search_bar.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_item_order_card.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/item_order_card.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_list_header_overlay.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_list_header_overlay.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_billiards_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_billiards_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/anim_slide_out_left.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_booking.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_booking.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_wechat_logo.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_wechat_logo.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_squash_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_squash_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_share.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_avatar_ring.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_avatar_ring.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_archery.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_archery.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_squash_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_squash_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_swimming_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_swimming_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_basketball.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_basketball.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_badminton.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_badminton.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/raw_venues.json.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/raw/venues.json"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_yoga.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_yoga.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_yoga_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_yoga_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_session_normal.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_session_normal.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/anim_item_fade_out.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/anim/item_fade_out.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_settings.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_type_pill.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_type_pill.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_yoga_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_yoga_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_bottom_sheet.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_skating.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_skating.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_date_selectable.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_date_selectable.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_service_center.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_service_center.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_card_overlay.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_card_overlay.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_list_orb_secondary.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_list_orb_secondary.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_venue.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_venue.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_booking.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_booking.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_alipay_logo.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_alipay_logo.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_tag_subsidy.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_tag_subsidy.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_home_section_card.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_home_section_card.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_location.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_feature_pill.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_feature_pill.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_login_dot.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_login_dot.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_billiards_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_billiards_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_swimming.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_swimming.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_basketball_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_basketball_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_about.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_about.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_tennis2.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_tennis2.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_session_full.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_session_full.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_dialog_payment.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/dialog_payment.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_register.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_list_orb.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_list_orb.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/animator_button_press_scale.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/animator/button_press_scale.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_boxing_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_boxing_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_basketball2.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_basketball2.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_login.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_favorite.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_favorite.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_home.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_football2.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_football2.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_search.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/animator_login_float_in.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/animator/login_float_in.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_home.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_new_tag.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_new_tag.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_badminton_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_badminton_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_boxing_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_boxing_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_profile.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_order.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_order.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_order_list.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_order_list.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_table_tennis.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_table_tennis.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_gym.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_gym.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_venue_detail.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_venue_detail.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_include_skeleton_venue_list.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/include_skeleton_venue_list.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_placeholder_venue_small.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/placeholder_venue_small.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_list_header.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_list_header.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_person.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_venue_list.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_venue_list.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/anim_slide_in_left.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_venue_placeholder.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_venue_placeholder.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_dialog_booking_confirm.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/dialog_booking_confirm.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_tennis.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_tennis.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_home_hero.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_home_hero.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_favorite_border.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_favorite_border.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_support.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_support.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_wechat_pay.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_wechat_pay.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_skating_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_skating_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/anim_slide_in_right.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_volleyball.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_volleyball.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_skating_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_skating_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_item_session_grid.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/item_session_grid.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_login_gradient.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_login_gradient.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_tag_vip.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_tag_vip.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_phone.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_swimming.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_swimming.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_badminton.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_badminton.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_table_tennis_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_table_tennis_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_football.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_football.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_tennis_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_tennis_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_diary.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_diary.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_level.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_level.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_ic_default_avatar.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/ic_default_avatar.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/raw_sessions.json.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/raw/sessions.json"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_basketball_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_basketball_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_button_primary_gradient.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_button_primary_gradient.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_tabletennis.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_tabletennis.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_glass_chip.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_glass_chip.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_session_selected.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_session_selected.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_badminton_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_badminton_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_archery_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_archery_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_tennis_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_tennis_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_climbing_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_climbing_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_service_status.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_service_status.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/anim_slide_out_right.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_search_bar.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_search_bar.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_glassmorphism.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_glassmorphism.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_avatar_rainbow.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_avatar_rainbow.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/raw_users.json.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/raw/users.json"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_activity_venue_map.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/activity_venue_map.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_gym_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_gym_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_swimming2.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_swimming2.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_climbing_card.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_climbing_card.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_bg_venue_score_pill.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/bg_venue_score_pill.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_swimming_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_swimming_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_billiards.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_billiards.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/drawable_venue_football_alt.png.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/drawable/venue_football_alt.png"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-debug-36:/layout_item_type_chip.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-38:/layout/item_type_chip.xml"
+    }
+]

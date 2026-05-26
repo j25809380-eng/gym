@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Retrofit-ready: INTERNET permission for future API integration -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:name=".AppApplication"
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.SportsBooking">
+
+        <!-- Launcher Activity (exported=true) -->
+        <activity
+            android:name=".view.home.HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Internal Activities (exported=false) -->
+        <activity android:name=".view.login.LoginActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".view.login.RegisterActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".view.MainActivity" android:exported="false" />
+        <activity android:name=".view.venue.VenueListActivity" android:exported="false" />
+        <activity android:name=".view.venue.VenueDetailActivity" android:exported="false" />
+        <activity android:name=".view.venue.VenueMapActivity" android:exported="false" />
+        <activity android:name=".view.booking.BookingActivity" android:exported="false" />
+        <activity android:name=".view.order.OrderListActivity" android:exported="false" />
+        <activity android:name=".view.profile.ProfileActivity" android:exported="false" />
+        <activity android:name=".view.service.ServiceCenterActivity" android:exported="false" />
+        <activity android:name=".view.admin.AdminVenueActivity" android:exported="false" />
+        <activity android:name=".view.admin.AdminOrderActivity" android:exported="false" />
+        <activity android:name=".view.admin.SuperAdminActivity" android:exported="false" />
+    </application>
+</manifest>

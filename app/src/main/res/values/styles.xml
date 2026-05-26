@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════
+      体育场馆预约 - 组件样式 (Component Styles)
+      风格：年轻活力 | 渐变胶囊按钮 | 大圆角卡片
+      ════════════════════════════════════════════════ -->
+
+    <!-- ──────────────────────────────────────────
+      基础主题 (日间)
+      ────────────────────────────────────────── -->
+    <style name="Theme.SportsBooking" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- 颜色 -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@android:color/white</item>
+        <!-- 全局圆角 -->
+        <item name="shapeAppearanceSmallComponent">@style/Shape.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.Large</item>
+        <!-- 字体 -->
+        <item name="fontFamily">sans-serif</item>
+        <!-- 状态栏 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/navbar_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      暗色主题
+      ────────────────────────────────────────── -->
+    <style name="Theme.SportsBooking.Dark" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/dark_text_primary</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@android:color/white</item>
+        <item name="shapeAppearanceSmallComponent">@style/Shape.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.Large</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/dark_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      圆角 Shape
+      ────────────────────────────────────────── -->
+    <style name="Shape.Small" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_sm</item>
+    </style>
+    <style name="Shape.Medium" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_lg</item>
+    </style>
+    <style name="Shape.Large" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_xl</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      按钮
+      ────────────────────────────────────────── -->
+    <!-- 主按钮（渐变蓝紫胶囊形） -->
+    <style name="Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/height_button_primary</item>
+        <item name="cornerRadius">@dimen/radius_3xl</item>
+        <item name="android:textColor">@color/btn_primary_text</item>
+        <item name="android:textSize">@dimen/text_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:stateListAnimator">@animator/button_press_scale</item>
+        <item name="android:elevation">@dimen/elevation_card</item>
+    </style>
+
+    <!-- 次级按钮（线框胶囊形） -->
+    <style name="Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/height_button_primary</item>
+        <item name="cornerRadius">@dimen/radius_3xl</item>
+        <item name="strokeColor">@color/btn_secondary_border</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/btn_secondary_text</item>
+        <item name="android:textSize">@dimen/text_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:stateListAnimator">@animator/button_press_scale</item>
+    </style>
+
+    <!-- 危险按钮（暖橙胶囊形） -->
+    <style name="Button.Danger" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/height_button_primary</item>
+        <item name="cornerRadius">@dimen/radius_3xl</item>
+        <item name="backgroundTint">@color/btn_danger_bg</item>
+        <item name="android:textColor">@color/btn_danger_text</item>
+        <item name="android:textSize">@dimen/text_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- 小按钮 -->
+    <style name="Button.Small" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/height_button_small</item>
+        <item name="cornerRadius">@dimen/radius_xl</item>
+        <item name="android:textColor">@color/btn_primary_text</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      输入框
+      ────────────────────────────────────────── -->
+    <style name="Widget.InputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_lg</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_lg</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_lg</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_lg</item>
+        <item name="boxStrokeColor">@color/colorOutline</item>
+        <item name="hintTextColor">@color/p_blue_400</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="android:layout_height">@dimen/height_input</item>
+        <item name="startIconTint">@color/p_neutral_400</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      卡片
+      ────────────────────────────────────────── -->
+    <style name="Card.Venue" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/radius_xl</item>
+        <item name="cardElevation">@dimen/elevation_card</item>
+        <item name="cardBackgroundColor">@color/card_bg</item>
+        <item name="contentPadding">0dp</item>
+    </style>
+
+    <style name="Card.Order" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/elevation_card</item>
+        <item name="cardBackgroundColor">@color/card_bg</item>
+        <item name="contentPadding">@dimen/card_padding_h</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      文字
+      ────────────────────────────────────────── -->
+    <style name="Text.Display">
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Text.Headline">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Text.Title">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Text.Subtitle">
+        <item name="android:textSize">@dimen/text_subtitle</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Text.Body">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:lineSpacingExtra">6dp</item>
+    </style>
+
+    <style name="Text.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/colorOnSurfaceSecondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Text.Price">
+        <item name="android:textSize">@dimen/text_price_md</item>
+        <item name="android:textColor">@color/colorAccent</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Text.Price.Large">
+        <item name="android:textSize">@dimen/text_price_lg</item>
+        <item name="android:textColor">@color/colorAccent</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      Chip标签
+      ────────────────────────────────────────── -->
+    <style name="Chip.Filter" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipCornerRadius">@dimen/radius_xl</item>
+        <item name="android:layout_height">@dimen/height_chip</item>
+        <item name="chipBackgroundColor">@color/p_neutral_100</item>
+        <item name="android:textColor">@color/colorOnSurfaceSecondary</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipIconVisible">true</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      底部导航
+      ────────────────────────────────────────── -->
+    <style name="BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:layout_height">@dimen/height_bottom_nav</item>
+        <item name="itemIconTint">@color/navbar_indicator</item>
+        <item name="itemTextColor">@color/navbar_indicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="android:elevation">@dimen/elevation_nav</item>
+    </style>
+
+    <!-- ──────────────────────────────────────────
+      Progress / Skeleton
+      ────────────────────────────────────────── -->
+    <style name="Widget.Skeleton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/bg_skeleton_shimmer</item>
+    </style>
+
+    <!-- Dummy parent for dot-notation -->
+    <style name="Text" />
+    <style name="Widget" />
+</resources>

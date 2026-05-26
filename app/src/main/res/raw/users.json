@@ -1,0 +1,7 @@
+[
+  {"id":"u001","name":"张三","phone":"user1","password":"123456","role":"USER","avatar":""},
+  {"id":"u002","name":"李四","phone":"user2","password":"123456","role":"USER","avatar":""},
+  {"id":"u003","name":"王馆长","phone":"admin1","password":"123456","role":"VENUE_ADMIN","venueId":"v001","avatar":""},
+  {"id":"u004","name":"陈经理","phone":"admin2","password":"123456","role":"VENUE_ADMIN","venueId":"v004","avatar":""},
+  {"id":"u005","name":"系统管理员","phone":"super","password":"admin888","role":"SUPER_ADMIN","avatar":""}
+]

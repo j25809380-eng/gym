@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?      浣撹偛鍦洪棰勭害 - 棰滆壊浠ょ墝绯荤粺 (Design Tokens)
+      椋庢牸锛氬勾杞绘椿鍔?| 钃濈传娓愬彉 | 姣涚幓鐠冪偣缂€ | 杞昏川鎰?      鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?    -->
+
+    <!-- 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€
+      LAYER 1: Primitive Tokens (鍘熷鑹插€?
+      鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€ -->
+
+    <!-- 钃濈传鑹查樁 (Primary Hue) -->
+    <color name="p_blue_50">#F0EFFF</color>
+    <color name="p_blue_100">#D6D2FF</color>
+    <color name="p_blue_200">#B3AAFF</color>
+    <color name="p_blue_300">#8B7FFF</color>
+    <color name="p_blue_400">#6C63FF</color>
+    <color name="p_blue_500">#5A4FEB</color>
+    <color name="p_blue_600">#4A3ED6</color>
+    <color name="p_blue_700">#3F3D9E</color>
+    <color name="p_blue_800">#2D2B7A</color>
+    <color name="p_blue_900">#1A1A4E</color>
+
+    <!-- 闈掔豢鑹查樁 (Secondary / Fresh) -->
+    <color name="p_cyan_50">#E0FAFF</color>
+    <color name="p_cyan_100">#B3F0FF</color>
+    <color name="p_cyan_200">#66E3FF</color>
+    <color name="p_cyan_300">#00D2FF</color>
+    <color name="p_cyan_400">#00B8E6</color>
+    <color name="p_cyan_500">#009ECC</color>
+    <color name="p_cyan_600">#3A7BD5</color>
+
+    <!-- 鏆栨鑹查樁 (Accent / CTA) -->
+    <color name="p_orange_50">#FFF0EE</color>
+    <color name="p_orange_100">#FFD6D1</color>
+    <color name="p_orange_200">#FFADA3</color>
+    <color name="p_orange_300">#FF8275</color>
+    <color name="p_orange_400">#FF6B6B</color>
+    <color name="p_orange_500">#E85555</color>
+    <color name="p_orange_600">#D14040</color>
+
+    <!-- 鑽у厜缁?(Highlight / 1鍏冨埜) -->
+    <color name="p_green_300">#5CF09C</color>
+    <color name="p_green_400">#00D68F</color>
+    <color name="p_green_500">#00B87A</color>
+
+    <!-- 涓€ц壊闃?(Neutral) -->
+    <color name="p_neutral_50">#F8F9FF</color>
+    <color name="p_neutral_100">#F0F1FA</color>
+    <color name="p_neutral_200">#E4E5F0</color>
+    <color name="p_neutral_300">#C8C9D6</color>
+    <color name="p_neutral_400">#9A9BB0</color>
+    <color name="p_neutral_500">#5A5A7E</color>
+    <color name="p_neutral_600">#3D3D5C</color>
+    <color name="p_neutral_700">#2B2B42</color>
+    <color name="p_neutral_800">#1A1A2E</color>
+    <color name="p_neutral_900">#0D0D1A</color>
+
+    <!-- 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€
+      LAYER 2: Semantic Tokens (璇箟鍒悕)
+      鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€ -->
+
+    <!-- 涓昏壊 -->
+    <color name="colorPrimary">@color/p_blue_400</color>
+    <color name="colorPrimaryVariant">@color/p_blue_700</color>
+    <color name="colorPrimaryDark">@color/p_blue_800</color>
+    <color name="colorOnPrimary">@android:color/white</color>
+
+    <!-- 杈呰壊 -->
+    <color name="colorSecondary">@color/p_cyan_300</color>
+    <color name="colorSecondaryVariant">@color/p_cyan_600</color>
+    <color name="colorOnSecondary">@color/p_neutral_900</color>
+
+    <!-- 寮鸿皟鑹?(CTA/浠锋牸/淇冮攢) -->
+    <color name="colorAccent">@color/p_orange_400</color>
+    <color name="colorAccentDark">@color/p_orange_600</color>
+    <color name="colorOnAccent">@android:color/white</color>
+
+    <!-- 璇箟鑹?-->
+    <color name="colorSuccess">@color/p_green_400</color>
+    <color name="colorWarning">#FFB340</color>
+    <color name="colorError">@color/p_orange_400</color>
+    <color name="colorInfo">@color/p_cyan_300</color>
+
+    <!-- 琛ㄩ潰鑹?-->
+    <color name="colorSurface">@color/p_neutral_50</color>
+    <color name="colorSurfaceCard">@android:color/white</color>
+    <color name="colorSurfaceElevated">@android:color/white</color>
+    <color name="colorOnSurface">@color/p_neutral_800</color>
+    <color name="colorOnSurfaceSecondary">@color/p_neutral_500</color>
+
+    <!-- 鑳屾櫙 -->
+    <color name="colorBackground">@color/p_neutral_50</color>
+    <color name="colorBackgroundDark">@color/p_neutral_900</color>
+    <color name="colorOnBackground">@color/p_neutral_800</color>
+
+    <!-- 杈规/鍒嗗壊 -->
+    <color name="colorOutline">@color/p_neutral_200</color>
+    <color name="colorDivider">@color/p_neutral_100</color>
+
+    <!-- 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€
+      LAYER 3: Component Tokens (缁勪欢浠ょ墝)
+      鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€ -->
+
+    <!-- 娓愬彉 -->
+    <color name="gradient_primary_start">@color/p_blue_400</color>
+    <color name="gradient_primary_end">@color/p_blue_700</color>
+    <color name="gradient_accent_start">@color/p_orange_400</color>
+    <color name="gradient_accent_end">@color/p_orange_600</color>
+    <color name="gradient_cyan_start">@color/p_cyan_300</color>
+    <color name="gradient_cyan_end">@color/p_cyan_600</color>
+    <color name="gradient_vip_start">#FFD700</color>
+    <color name="gradient_vip_end">#FF8C00</color>
+
+    <!-- 瀵艰埅鏍?-->
+    <color name="navbar_bg">#E6EBF5FF</color>
+    <color name="navbar_bg_dark">#E61A1A2E</color>
+    <color name="navbar_indicator">@color/p_blue_400</color>
+
+    <!-- 鎸夐挳 -->
+    <color name="btn_primary_bg_start">@color/p_blue_400</color>
+    <color name="btn_primary_bg_end">@color/p_blue_600</color>
+    <color name="btn_primary_text">@android:color/white</color>
+    <color name="btn_secondary_border">@color/p_blue_400</color>
+    <color name="btn_secondary_text">@color/p_blue_400</color>
+    <color name="btn_danger_bg">@color/p_orange_400</color>
+    <color name="btn_danger_text">@android:color/white</color>
+    <color name="btn_disabled_bg">@color/p_neutral_200</color>
+    <color name="btn_disabled_text">@color/p_neutral_400</color>
+
+    <!-- 鍗＄墖 -->
+    <color name="card_bg">@android:color/white</color>
+    <color name="card_shadow">#1A1A1A4D</color>
+
+    <!-- 鍦烘鐘舵€?-->
+    <color name="session_available_bg">#E8F5E9</color>
+    <color name="session_available_text">@color/p_green_500</color>
+    <color name="session_full_bg">#FFEBEE</color>
+    <color name="session_full_text">@color/p_orange_400</color>
+    <color name="session_selected_bg">@color/p_blue_50</color>
+    <color name="session_selected_border">@color/p_blue_400</color>
+
+    <!-- 璁㈠崟鐘舵€佹爣绛?-->
+    <color name="order_status_pending">@color/p_orange_400</color>
+    <color name="order_status_confirmed">@color/p_green_400</color>
+    <color name="order_status_used">@color/p_neutral_400</color>
+    <color name="order_status_cancelled">@color/p_neutral_400</color>
+    <color name="order_status_refunding">@color/p_cyan_300</color>
+    <color name="order_status_refunded">@color/p_green_400</color>
+
+    <!-- 浼樻儬鍒?淇冮攢鏍囩 -->
+    <color name="tag_coupon_bg">#FFF3E0</color>
+    <color name="tag_coupon_text">#E65100</color>
+    <color name="tag_new_bg">@color/p_green_300</color>
+    <color name="tag_new_text">@color/p_neutral_900</color>
+    <color name="tag_hot_bg">@color/p_orange_400</color>
+    <color name="tag_hot_text">@android:color/white</color>
+
+    <!-- 楠ㄦ灦灞?-->
+    <color name="skeleton_base">@color/p_neutral_100</color>
+    <color name="skeleton_shimmer">@color/p_neutral_200</color>
+
+    <!-- 鏆楄壊妯″紡 -->
+    <color name="dark_surface">#1E1E2E</color>
+    <color name="dark_card">#2A2A3E</color>
+    <color name="dark_background">#121220</color>
+    <color name="dark_divider">#2E2E42</color>
+    <color name="dark_text_primary">#EAEAF0</color>
+    <color name="dark_text_secondary">#9090A8</color>
+
+    <!-- 姣涚幓鐠?-->
+    <color name="glass_bg">#CCF8F9FF</color>
+    <color name="glass_bg_dark">#CC1A1A2E</color>
+    <color name="glass_border">#40FFFFFF</color>
+
+    <!-- 璇勫垎鏄?-->
+    <color name="star_filled">#FFB340</color>
+    <color name="star_empty">@color/p_neutral_200</color>
+    <!-- ==================== 布局引用别名 ==================== -->
+    <color name="bg_light">@color/colorBackground</color>
+    <color name="card_glass_bg">#CCFFFFFF</color>
+    <color name="text_primary">@color/colorOnSurface</color>
+    <color name="text_secondary">@color/colorOnSurfaceSecondary</color>
+    <color name="white">@android:color/white</color>
+    <color name="colorPrimaryAlpha">#336C63FF</color>
+    <color name="divider_color">@color/colorDivider</color>
+</resources>
+

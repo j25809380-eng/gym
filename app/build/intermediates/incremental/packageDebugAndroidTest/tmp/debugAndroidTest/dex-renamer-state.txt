@@ -1,0 +1,4 @@
+#Sun May 24 20:45:04 GMT+08:00 2026
+base.0=C\:\\Users\\25809\\Desktop\\体育场馆预约\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

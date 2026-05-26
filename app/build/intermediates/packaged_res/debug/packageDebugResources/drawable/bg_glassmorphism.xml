@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 毛玻璃模拟半透明背景 (配合 CardView 使用) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/glass_bg"/>
+    <corners android:radius="@dimen/radius_lg"/>
+    <stroke android:width="0.5dp" android:color="@color/glass_border"/>
+</shape>

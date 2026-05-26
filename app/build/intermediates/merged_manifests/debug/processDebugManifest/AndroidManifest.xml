@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.sportsvenuebooking"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="34" />
+    <!-- Retrofit-ready: INTERNET permission for future API integration -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <permission
+        android:name="com.example.sportsvenuebooking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.example.sportsvenuebooking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+
+    <application
+        android:name="com.example.sportsvenuebooking.AppApplication"
+        android:allowBackup="false"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:debuggable="true"
+        android:extractNativeLibs="false"
+        android:label="@string/app_name"
+        android:testOnly="true"
+        android:theme="@style/Theme.SportsBooking" >
+
+        <!-- Launcher Activity (exported=true) -->
+        <activity
+            android:name="com.example.sportsvenuebooking.view.home.HomeActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Internal Activities (exported=false) -->
+        <activity
+            android:name="com.example.sportsvenuebooking.view.login.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.login.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.venue.VenueListActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.venue.VenueDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.venue.VenueMapActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.booking.BookingActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.order.OrderListActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.profile.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.service.ServiceCenterActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.admin.AdminVenueActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.admin.AdminOrderActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.sportsvenuebooking.view.admin.SuperAdminActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.example.sportsvenuebooking.androidx-startup"
+            android:exported="false" >
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" >
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

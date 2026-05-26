@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tv_chip_label"
+    style="@style/Chip.Filter"
+    android:layout_width="wrap_content"
+    android:layout_height="36dp"
+    android:layout_marginEnd="10dp"
+    android:checkable="true"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:textColor="@color/colorOnSurfaceSecondary"
+    app:checkedIconVisible="false"
+    app:chipBackgroundColor="@color/p_neutral_100"
+    app:chipStrokeColor="@color/colorOutline"
+    app:chipStrokeWidth="1dp"
+    app:textStartPadding="14dp"
+    app:textEndPadding="14dp" />

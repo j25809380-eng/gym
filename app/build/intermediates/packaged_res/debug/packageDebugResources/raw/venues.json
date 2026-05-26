@@ -1,0 +1,347 @@
+[
+  {
+    "id": "v001",
+    "name": "天河篮球中心",
+    "type": "BASKETBALL",
+    "address": "广州市天河区体育西路99号",
+    "facilities": [
+      "室内木地板",
+      "电子记分牌",
+      "更衣室",
+      "淋浴间",
+      "停车场"
+    ],
+    "images": [
+      "venue_basketball",
+      "venue_basketball_alt"
+    ],
+    "latitude": 23.1379,
+    "longitude": 113.3263,
+    "phone": "020-38798888",
+    "openTime": "08:00",
+    "closeTime": "22:00",
+    "description": "标准室内篮球场，配备专业灯光和木质运动地板，适合训练、公司团建和业余联赛。"
+  },
+  {
+    "id": "v002",
+    "name": "越秀足球公园",
+    "type": "FOOTBALL",
+    "address": "广州市越秀区应元路34号",
+    "facilities": [
+      "人造草坪",
+      "五人制球场",
+      "夜间照明",
+      "更衣室",
+      "停车场"
+    ],
+    "images": [
+      "venue_football",
+      "venue_football_alt"
+    ],
+    "latitude": 23.1416,
+    "longitude": 113.269,
+    "phone": "020-83565555",
+    "openTime": "06:00",
+    "closeTime": "22:00",
+    "description": "城市中心足球场地，提供五人制和七人制预约，灯光充足，晚间运动体验稳定。"
+  },
+  {
+    "id": "v003",
+    "name": "海珠羽毛球训练馆",
+    "type": "BADMINTON",
+    "address": "广州市海珠区新港西路135号",
+    "facilities": [
+      "塑胶场地",
+      "防眩灯光",
+      "更衣室",
+      "器材租赁",
+      "空调"
+    ],
+    "images": [
+      "venue_badminton",
+      "venue_badminton_alt"
+    ],
+    "latitude": 23.0978,
+    "longitude": 113.2918,
+    "phone": "020-84118888",
+    "openTime": "09:00",
+    "closeTime": "22:00",
+    "description": "多片标准羽毛球场，地胶弹性好，适合日常训练、双打约球和小型比赛。"
+  },
+  {
+    "id": "v004",
+    "name": "天河恒温游泳馆",
+    "type": "SWIMMING",
+    "address": "广州市天河区体育东路78号",
+    "facilities": [
+      "50米泳池",
+      "恒温系统",
+      "救生员",
+      "淋浴间",
+      "储物柜"
+    ],
+    "images": [
+      "venue_swimming",
+      "venue_swimming_alt"
+    ],
+    "latitude": 23.1333,
+    "longitude": 113.3181,
+    "phone": "020-85516666",
+    "openTime": "07:00",
+    "closeTime": "21:00",
+    "description": "室内恒温泳池，水质清澈，分设快慢泳道，适合健身游泳和青少年训练。"
+  },
+  {
+    "id": "v005",
+    "name": "大学城网球中心",
+    "type": "TENNIS",
+    "address": "广州市番禺区大学城外环西路168号",
+    "facilities": [
+      "硬地球场",
+      "夜间灯光",
+      "观众席",
+      "更衣室",
+      "球拍租赁"
+    ],
+    "images": [
+      "venue_tennis",
+      "venue_tennis_alt"
+    ],
+    "latitude": 23.0489,
+    "longitude": 113.3837,
+    "phone": "020-39348888",
+    "openTime": "08:00",
+    "closeTime": "21:00",
+    "description": "户外硬地网球中心，场地维护良好，适合教学、训练和周末约球。"
+  },
+  {
+    "id": "v006",
+    "name": "黄埔乒乓球馆",
+    "type": "TABLE_TENNIS",
+    "address": "广州市黄埔区丰乐北路12号",
+    "facilities": [
+      "专业球台",
+      "防滑地板",
+      "计分器",
+      "空调",
+      "器材租赁"
+    ],
+    "images": [
+      "venue_table_tennis",
+      "venue_table_tennis_alt"
+    ],
+    "latitude": 23.1072,
+    "longitude": 113.4643,
+    "phone": "020-82293333",
+    "openTime": "09:00",
+    "closeTime": "22:00",
+    "description": "专业乒乓球训练空间，球台间距宽敞，适合单练、陪练和小组循环赛。"
+  },
+  {
+    "id": "v007",
+    "name": "珠江新城综合健身房",
+    "type": "GYM",
+    "address": "广州市天河区华夏路10号",
+    "facilities": [
+      "力量区",
+      "有氧区",
+      "私教室",
+      "淋浴间",
+      "体测设备"
+    ],
+    "images": [
+      "venue_gym",
+      "venue_gym_alt"
+    ],
+    "latitude": 23.1208,
+    "longitude": 113.3235,
+    "phone": "020-38018888",
+    "openTime": "06:30",
+    "closeTime": "23:00",
+    "description": "综合健身空间，覆盖力量训练、有氧器械和功能训练，适合下班后高效运动。"
+  },
+  {
+    "id": "v008",
+    "name": "荔湾排球馆",
+    "type": "VOLLEYBALL",
+    "address": "广州市荔湾区中山八路55号",
+    "facilities": [
+      "室内排球场",
+      "缓冲地胶",
+      "电子记分牌",
+      "更衣室",
+      "观赛区"
+    ],
+    "images": [
+      "venue_volleyball",
+      "venue_volleyball_alt"
+    ],
+    "latitude": 23.1259,
+    "longitude": 113.2382,
+    "phone": "020-81238888",
+    "openTime": "08:30",
+    "closeTime": "22:00",
+    "description": "标准室内排球场，网高可调，适合训练、社群活动和单位比赛。"
+  },
+  {
+    "id": "v009",
+    "name": "白云瑜伽普拉提馆",
+    "type": "YOGA",
+    "address": "广州市白云区云城西路88号",
+    "facilities": [
+      "木质练习室",
+      "瑜伽垫",
+      "普拉提器械",
+      "香氛系统",
+      "更衣室"
+    ],
+    "images": [
+      "venue_yoga",
+      "venue_yoga_alt"
+    ],
+    "latitude": 23.1846,
+    "longitude": 113.2651,
+    "phone": "020-36628888",
+    "openTime": "07:00",
+    "closeTime": "21:30",
+    "description": "安静明亮的瑜伽普拉提空间，适合基础拉伸、核心训练和小班私教预约。"
+  },
+  {
+    "id": "v010",
+    "name": "番禺拳击训练馆",
+    "type": "BOXING",
+    "address": "广州市番禺区市桥街光明北路21号",
+    "facilities": [
+      "拳台",
+      "沙袋区",
+      "护具租赁",
+      "体能区",
+      "淋浴间"
+    ],
+    "images": [
+      "venue_boxing",
+      "venue_boxing_alt"
+    ],
+    "latitude": 22.9448,
+    "longitude": 113.3646,
+    "phone": "020-84828888",
+    "openTime": "10:00",
+    "closeTime": "22:30",
+    "description": "面向大众和进阶训练者的拳击馆，提供拳台、沙袋和体能训练区域。"
+  },
+  {
+    "id": "v011",
+    "name": "海心沙攀岩馆",
+    "type": "CLIMBING",
+    "address": "广州市天河区临江大道海心沙东区",
+    "facilities": [
+      "抱石墙",
+      "速度墙",
+      "安全垫",
+      "护具租赁",
+      "教练指导"
+    ],
+    "images": [
+      "venue_climbing",
+      "venue_climbing_alt"
+    ],
+    "latitude": 23.1127,
+    "longitude": 113.3186,
+    "phone": "020-87568888",
+    "openTime": "09:30",
+    "closeTime": "22:00",
+    "description": "室内攀岩空间，路线难度分级清晰，适合新手体验和进阶抱石训练。"
+  },
+  {
+    "id": "v012",
+    "name": "体育西壁球馆",
+    "type": "SQUASH",
+    "address": "广州市天河区体育西横街26号",
+    "facilities": [
+      "玻璃壁球房",
+      "专业地板",
+      "球拍租赁",
+      "更衣室",
+      "预约计时"
+    ],
+    "images": [
+      "venue_squash",
+      "venue_squash_alt"
+    ],
+    "latitude": 23.132,
+    "longitude": 113.3202,
+    "phone": "020-38868888",
+    "openTime": "09:00",
+    "closeTime": "22:00",
+    "description": "标准壁球房，回弹清晰，适合高强度有氧训练和双人对抗。"
+  },
+  {
+    "id": "v013",
+    "name": "越秀台球俱乐部",
+    "type": "BILLIARDS",
+    "address": "广州市越秀区北京路238号",
+    "facilities": [
+      "美式台球桌",
+      "斯诺克桌",
+      "球杆租赁",
+      "休息区",
+      "计时系统"
+    ],
+    "images": [
+      "venue_billiards",
+      "venue_billiards_alt"
+    ],
+    "latitude": 23.1253,
+    "longitude": 113.2697,
+    "phone": "020-83398888",
+    "openTime": "10:00",
+    "closeTime": "24:00",
+    "description": "舒适台球俱乐部，提供美式台球和斯诺克桌，适合朋友聚会和练球。"
+  },
+  {
+    "id": "v014",
+    "name": "花城滑冰中心",
+    "type": "SKATING",
+    "address": "广州市天河区花城大道89号",
+    "facilities": [
+      "真冰场",
+      "冰鞋租赁",
+      "护具租赁",
+      "教练课程",
+      "观赛区"
+    ],
+    "images": [
+      "venue_skating",
+      "venue_skating_alt"
+    ],
+    "latitude": 23.1196,
+    "longitude": 113.3291,
+    "phone": "020-38328888",
+    "openTime": "10:00",
+    "closeTime": "22:00",
+    "description": "室内真冰滑冰场，冰面维护稳定，适合亲子体验、自由滑和基础课程。"
+  },
+  {
+    "id": "v015",
+    "name": "南沙射箭馆",
+    "type": "ARCHERY",
+    "address": "广州市南沙区环市大道中128号",
+    "facilities": [
+      "标准箭道",
+      "反曲弓",
+      "护具租赁",
+      "电子计分",
+      "教练指导"
+    ],
+    "images": [
+      "venue_archery",
+      "venue_archery_alt"
+    ],
+    "latitude": 22.8016,
+    "longitude": 113.5254,
+    "phone": "020-39018888",
+    "openTime": "09:00",
+    "closeTime": "21:30",
+    "description": "标准室内射箭馆，配备电子计分和基础教学，适合体验、练习和小组活动。"
+  }
+]

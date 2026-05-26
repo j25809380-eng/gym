@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺?      浣撹偛鍦洪棰勭害 - 灏哄浠ょ墝 (Spacing & Shape Scale)
+      鍩哄噯: 4dp 閫掑浣撶郴 (Material Design 3 鍏煎)
+      鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲鈺愨晲 -->
+
+    <!-- 鈹€鈹€ Spacing Scale (闂磋窛) 鈹€鈹€ -->
+    <dimen name="space_0">0dp</dimen>
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="space_56">56dp</dimen>
+    <dimen name="space_64">64dp</dimen>
+
+    <!-- 鈹€鈹€ Corner Radius (鍦嗚 - 骞磋交鍖? 16-28dp) 鈹€鈹€ -->
+    <dimen name="radius_xs">4dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_xl">20dp</dimen>
+    <dimen name="radius_2xl">24dp</dimen>
+    <dimen name="radius_3xl">28dp</dimen>
+    <dimen name="radius_full">100dp</dimen>       <!-- 鑳跺泭褰?-->
+
+    <!-- 鈹€鈹€ Elevation (闃村奖灞傜骇) 鈹€鈹€ -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_card">4dp</dimen>
+    <dimen name="elevation_fab">8dp</dimen>
+    <dimen name="elevation_dialog">12dp</dimen>
+    <dimen name="elevation_nav">16dp</dimen>
+
+    <!-- 鈹€鈹€ Component Heights (缁勪欢楂樺害) 鈹€鈹€ -->
+    <dimen name="height_button_primary">48dp</dimen>
+    <dimen name="height_button_small">36dp</dimen>
+    <dimen name="height_input">52dp</dimen>
+    <dimen name="height_toolbar">56dp</dimen>
+    <dimen name="height_bottom_nav">64dp</dimen>
+    <dimen name="height_chip">36dp</dimen>
+    <dimen name="height_session_item">72dp</dimen>
+    <dimen name="height_date_selector">48dp</dimen>
+
+    <!-- 鈹€鈹€ Icon Sizes 鈹€鈹€ -->
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+
+    <!-- 鈹€鈹€ Avatar 鈹€鈹€ -->
+    <dimen name="avatar_profile">80dp</dimen>
+    <dimen name="avatar_small">40dp</dimen>
+    <dimen name="avatar_medium">56dp</dimen>
+
+    <!-- 鈹€鈹€ Card 鈹€鈹€ -->
+    <dimen name="card_padding_h">16dp</dimen>
+    <dimen name="card_padding_v">16dp</dimen>
+    <dimen name="card_image_height">150dp</dimen>
+    <dimen name="card_venue_width">160dp</dimen>   <!-- 鐎戝竷娴佸垪瀹?-->
+
+    <!-- 鈹€鈹€ Page 鈹€鈹€ -->
+    <dimen name="page_horizontal_margin">16dp</dimen>
+    <dimen name="page_vertical_margin">12dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+
+    <!-- 鈹€鈹€ Banner 鈹€鈹€ -->
+    <dimen name="banner_height">220dp</dimen>
+    <dimen name="profile_header_height">180dp</dimen>
+
+    <!-- 鈹€鈹€ Typography Scale (瀛椾綋澶у皬) 鈹€鈹€ -->
+    <dimen name="text_display">28sp</dimen>        <!-- 澶ф爣棰?-->
+    <dimen name="text_headline">22sp</dimen>        <!-- 椤甸潰鏍囬 -->
+    <dimen name="text_title">18sp</dimen>            <!-- 鍖哄潡鏍囬 -->
+    <dimen name="text_subtitle">16sp</dimen>        <!-- 鍗＄墖鏍囬 -->
+    <dimen name="text_body">14sp</dimen>            <!-- 姝ｆ枃 -->
+    <dimen name="text_caption">12sp</dimen>         <!-- 杈呭姪淇℃伅 -->
+    <dimen name="text_price_lg">24sp</dimen>        <!-- 澶т环鏍?-->
+    <dimen name="text_price_md">20sp</dimen>        <!-- 涓环鏍?-->
+    <dimen name="text_button">16sp</dimen>          <!-- 鎸夐挳鏂囧瓧 -->
+    <dimen name="text_tag">11sp</dimen>             <!-- 鏍囩 -->
+    <dimen name="text_search">15sp</dimen>          <!-- 鎼滅储妗?-->
+
+    <!-- 鈹€鈹€ Touch Target (鍙偣鍑绘渶灏忓尯鍩?- WCAG) 鈹€鈹€ -->
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- 鈹€鈹€ Divider 鈹€鈹€ -->
+    <dimen name="divider_thickness">0.5dp</dimen>
+    <dimen name="divider_indent">72dp</dimen>
+
+    <!-- 鈹€鈹€ Glow / Shadow offset 鈹€鈹€ -->
+    <dimen name="shadow_offset_y">2dp</dimen>
+    <dimen name="shadow_blur">8dp</dimen>
+
+    <!-- ==================== 布局引用别名 ==================== -->
+    <dimen name="card_elevation">@dimen/elevation_card</dimen>
+    <dimen name="card_elevation_large">8dp</dimen>
+    <dimen name="button_height">@dimen/height_button_primary</dimen>
+    <dimen name="search_bar_height">48dp</dimen>
+    <dimen name="bottom_bar_height">64dp</dimen>
+    <dimen name="card_corner_radius">@dimen/radius_lg</dimen>
+</resources>
+
