@@ -3719,6 +3719,8 @@ id ll_body
 id ll_contact_info
 id ll_description
 id ll_dots
+id ll_event_list
+id ll_event_section
 id ll_feature_list
 id ll_featured_spots
 id ll_focus_actions

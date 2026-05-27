@@ -38,6 +38,8 @@ public class ServiceCenterActivity extends BaseActivity<Object> {
     private LinearLayout llFeatureList;
     private LinearLayout llNoticeList;
     private LinearLayout llFocusActions;
+    private LinearLayout llEventSection;
+    private LinearLayout llEventList;
     private TextView tvTitle;
     private TextView tvSubtitle;
     private TextView tvBannerTitle;
@@ -67,6 +69,8 @@ public class ServiceCenterActivity extends BaseActivity<Object> {
         llFeatureList = findViewById(R.id.ll_feature_list);
         llNoticeList = findViewById(R.id.ll_notice_list);
         llFocusActions = findViewById(R.id.ll_focus_actions);
+        llEventSection = findViewById(R.id.ll_event_section);
+        llEventList = findViewById(R.id.ll_event_list);
         tvTitle = findViewById(R.id.tv_title);
         tvSubtitle = findViewById(R.id.tv_subtitle);
         tvBannerTitle = findViewById(R.id.tv_banner_title);
@@ -92,6 +96,7 @@ public class ServiceCenterActivity extends BaseActivity<Object> {
         bindFocusHeader();
         renderQuickActions();
         renderFocusActions();
+        renderEventActivities();
         renderFeatures();
         renderNotices();
     }
@@ -142,6 +147,13 @@ public class ServiceCenterActivity extends BaseActivity<Object> {
 
     private void renderFeatures() {
         llFeatureList.removeAllViews();
+        if (isEventFocus()) {
+            addFeature("赛事报名通道", "开放中", "支持个人、组队和企业报名，报名后可生成参赛凭证和签到记录。");
+            addFeature("赛程安排提醒", "已同步", "展示开赛时间、签到时段和候补规则，方便队伍提前准备。");
+            addFeature("分组与抽签", "可查看", "按项目、年龄组和组织方式快速筛选活动，减少人工沟通。");
+            addFeature("现场保障说明", "已准备", "提供裁判、器材、饮水和应急联络说明，适合赛事落地。");
+            return;
+        }
         addFeature("赛事活动报名", "开放报名", "支持按项目、区域和企业组织筛选活动，报名后可生成参赛记录。");
         addFeature("体育培训课程", "可预约", "提供教练课、公益课和青少年课程，后续可扩展课程表与签到核销。");
         addFeature("惠民优惠券", "可领取", "免费券、定额券和低峰时段券可本地记录领取状态。");
@@ -150,9 +162,56 @@ public class ServiceCenterActivity extends BaseActivity<Object> {
 
     private void renderNotices() {
         llNoticeList.removeAllViews();
+        if (isEventFocus()) {
+            addNotice("5 月 31 日 19:00 天河篮球中心企业三人赛开放报名，8 队上限");
+            addNotice("6 月 1 日 08:30 海珠体育公园社区羽毛球公开赛，支持现场签到");
+            addNotice("周末上午亲子运动嘉年华已开放家庭组候补名额，先到先得");
+            return;
+        }
         addNotice("本周 19:00 天河篮球中心企业三人赛开放报名");
         addNotice("工作日 14:00-17:00 低峰惠民券可在支付前抵扣");
         addNotice("珠江新城综合健身房提供体测设备，可作为体测预约入口");
+    }
+
+    private void renderEventActivities() {
+        if (llEventSection == null || llEventList == null) {
+            return;
+        }
+        llEventList.removeAllViews();
+        llEventSection.setVisibility(isEventFocus() ? android.view.View.VISIBLE : android.view.View.GONE);
+        if (!isEventFocus()) {
+            return;
+        }
+
+        addEventCard(
+                "天河周末三人篮球挑战赛",
+                "5 月 31 日 19:00 - 21:00",
+                "天河篮球中心 · 1 号馆",
+                "报名中",
+                "企业赛 · 三人制 · 8 队上限",
+                "适合公司组队或老朋友组队参赛，赛前 30 分钟统一签到，现场可领取号码布。",
+                "去查看报名入口",
+                () -> openBestVenueForSport("BASKETBALL"));
+
+        addEventCard(
+                "海珠社区羽毛球公开赛",
+                "6 月 1 日 08:30 - 12:00",
+                "海珠体育公园 · 羽毛球馆",
+                "即将开赛",
+                "社区赛 · 双打 · 男女混合组",
+                "覆盖晨间场和上午场，支持个人报名后自动匹配队友，适合附近居民参与。",
+                "查看场馆详情",
+                () -> openBestVenueForSport("BADMINTON"));
+
+        addEventCard(
+                "亲子运动嘉年华",
+                "6 月 2 日 09:00 - 11:30",
+                "珠江新城综合健身房 · 多功能区",
+                "名额紧张",
+                "亲子组 · 趣味闯关 · 体验赛",
+                "围绕跑跳投和协作闯关设计，家长和孩子一起完成关卡后可领取纪念奖牌。",
+                "进入活动场地",
+                this::openVenueList);
     }
 
     private void addQuickAction(String title, String desc, Runnable action) {
@@ -190,6 +249,63 @@ public class ServiceCenterActivity extends BaseActivity<Object> {
         card.addView(descView);
         card.setOnClickListener(v -> action.run());
         llFocusActions.addView(card);
+    }
+
+    private void addEventCard(String title, String time, String venue, String status, String tags, String desc, String actionLabel, Runnable action) {
+        LinearLayout card = createCard();
+        card.setLayoutParams(new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT));
+        card.setBackgroundColor(Color.parseColor("#FFFFFF"));
+        card.setPadding(dp(16), dp(16), dp(16), dp(16));
+
+        LinearLayout headerRow = new LinearLayout(this);
+        headerRow.setOrientation(LinearLayout.HORIZONTAL);
+        headerRow.setGravity(Gravity.CENTER_VERTICAL);
+
+        TextView titleView = makeText(title, 17, "#222222");
+        titleView.setLayoutParams(new LinearLayout.LayoutParams(0,
+                LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        titleView.setTypeface(titleView.getTypeface(), android.graphics.Typeface.BOLD);
+
+        TextView statusView = makeText(status, 11, "#FFFFFF");
+        statusView.setBackgroundResource(R.drawable.bg_venue_feature_pill);
+        statusView.setPadding(dp(10), dp(4), dp(10), dp(4));
+        statusView.setGravity(Gravity.CENTER);
+
+        headerRow.addView(titleView);
+        headerRow.addView(statusView);
+        card.addView(headerRow);
+
+        TextView timeView = makeText("时间：" + time, 13, "#555555");
+        timeView.setPadding(0, dp(8), 0, 0);
+        card.addView(timeView);
+
+        TextView venueView = makeText("场地：" + venue, 13, "#555555");
+        venueView.setPadding(0, dp(4), 0, 0);
+        card.addView(venueView);
+
+        TextView tagsView = makeText("标签：" + tags, 12, "#4A4A68");
+        tagsView.setBackgroundResource(R.drawable.bg_glass_chip);
+        tagsView.setPadding(dp(12), dp(8), dp(12), dp(8));
+        LinearLayout.LayoutParams tagsParams = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT);
+        tagsParams.setMargins(0, dp(10), 0, 0);
+        tagsView.setLayoutParams(tagsParams);
+        card.addView(tagsView);
+
+        TextView descView = makeText(desc, 13, "#666666");
+        descView.setPadding(0, dp(10), 0, 0);
+        card.addView(descView);
+
+        TextView actionView = makeText(actionLabel + "  →", 13, "#3F3D9E");
+        actionView.setTypeface(actionView.getTypeface(), android.graphics.Typeface.BOLD);
+        actionView.setPadding(0, dp(12), 0, 0);
+        card.addView(actionView);
+
+        card.setOnClickListener(v -> action.run());
+        llEventList.addView(card);
     }
 
     private void addFeature(String title, String status, String desc) {
